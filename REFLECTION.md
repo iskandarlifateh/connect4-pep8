@@ -1,9 +1,10 @@
 # Reflection
 
 **1. Linter issues.** I started with 140 issues and finished with
-0. The most common kind was indentation (E111), because the
-original used 2 spaces instead of 4, followed by missing whitespace and
-long lines. 
+0. The most common kind was E111 (indentation, 137 of 140), because
+the original used 2 spaces instead of 4. The rest were 2 E203
+(whitespace before ":" in slices) and 1 W292 (no newline at the end
+of the file).
 
 **2. Three important changes.**
 First, I replaced the four copy-pasted win-check loops with one shared
