@@ -3,8 +3,7 @@
 **1. Linter issues.** I started with 140 issues and finished with
 0. The most common kind was indentation (E111), because the
 original used 2 spaces instead of 4, followed by missing whitespace and
-long lines. (Fill in the numbers from `lint_before.txt` and
-`lint_after.txt` after running `run_lint.sh`.)
+long lines. 
 
 **2. Three important changes.**
 First, I replaced the four copy-pasted win-check loops with one shared
